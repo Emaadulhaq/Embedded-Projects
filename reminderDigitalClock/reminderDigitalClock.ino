@@ -13,8 +13,8 @@
 Adafruit_SSD1306 display(SCREEN_WIDTH, SCREEN_HEIGHT, &Wire, OLED_RESET);
 
 // WiFi credentials
-const char* ssid = "TabishTP-Link_B736";
-const char* password = "Zainabu@01";
+const char* ssid = "Wifi_SSID";
+const char* password = "Password";
 
 // Timezone offset in seconds (e.g., 5 hours * 3600 seconds/hour for UTC+5)
 const long utcOffsetInSeconds = 2 * 3600;
